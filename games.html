@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Juegos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="games-page">
+    <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="poetry.html">Poetry</a>
+            <a href="games.html">Juegos</a>
+    </nav>
+    <div class="game-welcome">
+    <h1>JUEGOS</h1>
+    <p>
+        Welcome, adventurer! Welcome to the Guild.
+        This little space is created to showcase some of my
+        gaming experiences. Hope you find something interesting here.
+    </p>
+    </div>
+
+<section class="game-archive">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="game-sidebar">
+
+        <h2>Guild Archive</h2>
+
+        <button class="filter-btn active" data-filter="all">
+            All Games
+        </button>
+
+        <button class="filter-btn" data-filter="completed">
+            Completed
+        </button>
+
+        <button class="filter-btn" data-filter="playing">
+            Currently Playing
+        </button>
+
+        <button class="filter-btn" data-filter="wishlist">
+            Wishlist
+        </button>
+
+        <h2>Collections</h2>
+
+        <button class="filter-btn" data-filter="pokemon">
+            Pokémon
+        </button>
+
+        <button class="filter-btn" data-filter="favourite">
+            Favourites
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN GAME CONTENT -->
+    <div class="game-content">
+
+        <div class="archive-heading">
+            <h2 id="archive-title">All Games</h2>
+
+            <button id="random-game">
+                 Random Adventure
+            </button>
+        </div>
+
+        <input
+            type="text"
+            id="game-search"
+            placeholder="Search your game collection..."
+        >
+
+        <div class="game-grid" id="game-grid">
+
+
+            <!-- Hollow Knight -->
+            <article
+                class="game-card"
+                data-status="completed"
+                data-category="regular"
+                data-favourite="true"
+            >
+
+                <img
+                    src="images/hollowknight.jpg"
+                    alt="Hollow Knight game cover"
+                >
+
+                <h3>Hollow Knight</h3>
+
+                <span class="game-status completed">
+                    Completed
+                </span>
+
+                <p>
+                    <strong>Personal Rating:</strong>
+                    Overwhelmingly Positive
+                </p>
+
+                <p>
+                    <strong>Personal Review:</strong>
+                    Potimas Geo!!
+                </p>
+
+                <button class="game-open">
+                    View
+                </button>
+
+            </article>
+
+
+            <!-- Persona 4 -->
+            <article
+                class="game-card"
+                data-status="playing"
+                data-category="regular"
+                data-favourite="false"
+            >
+
+                <img
+                    src="images/persona4.jpg"
+                    alt="Persona 4 game cover"
+                >
+
+                <h3>Persona 4</h3>
+
+                <span class="game-status playing">
+                    Currently Playing
+                </span>
+
+                <p>
+                    <strong>Personal Rating:</strong>
+                    Overwhelmingly Positive
+                </p>
+
+                <p>
+                    <strong>Personal Review:</strong>
+                    First time experiencing this kind of game.
+                    Very colourful, yet so much to learn.
+                </p>
+
+                <button class="game-open">
+                    View
+                </button>
+
+            </article>
+
+
+            <!--SuperMeat Boy-->
+            <article
+                class="game-card"
+                data-status="wishlist"
+                data-category="regular"
+                data-favourite="false"
+            >
+
+                <img
+                    src="images/meatboy.jpg"
+                    alt="Super Meat Boy game cover"
+                >
+
+                <h3>Super Meat Boy</h3>
+
+                <span class="game-status wishlist">
+                    Wishlist
+                </span>
+
+                <p>
+                    <strong>Expectation:</strong>
+                    Expecting a packed platformer,
+                    hard enough to give me some rage.
+                </p>
+
+                <button class="game-open">
+                    View
+                </button>
+
+            </article>
+            <!-- POKEMON EMERALD -->
+        <article
+            class="game-card"
+            data-status="completed"
+            data-category="pokemon"
+            data-favourite="false"
+        >
+
+            <img
+                src="images/pokemonemerald.jpg"
+                alt="Pokemon Emerald game cover"
+            >
+
+            <h3>Pokémon Emerald</h3>
+
+            <span class="game-status completed">
+                Completed
+            </span>
+
+            <p>
+                <strong>Personal Rating:</strong>
+                Amazing
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                You get to fight BOTH team aqua and team magma.
+            </p>
+
+            <button class="game-open">
+                View
+            </button>
+
+        </article>
+
+        <!-- BLASPHEMOUS -->
+        <article class="game-card" data-status="completed" data-category="other" data-favourite="false">
+            <img src="images/blasphemous.jpg" alt="Blasphemous cover">
+            <h3>Blasphemous</h3>
+            <span class="game-status wishlist">Completed</span>
+            <p>
+                <strong>Personal Review:</strong>
+                Actually one of the most stunning visuals I have ever scene.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- BLASPHEMOUS II -->
+        <article class="game-card" data-status="wishlist" data-category="other" data-favourite="false">
+            <img src="images/blasphemous2.jpg" alt="Blasphemous II cover">
+            <h3>Blasphemous II</h3>
+            <span class="game-status wishlist">Wishlist</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                YET TO PLAY
+            </p>
+
+            <p>
+                <strong>Expectation:</strong>
+                Nothing i want to go back to Mea Culpa.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- CELESTE -->
+        <article class="game-card" data-status="Completed" data-category="other" data-favourite="false">
+            <img src="images/celeste.jpg" alt="Celeste cover">
+            <h3>Celeste</h3>
+            <span class="game-status wishlist">completed</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Crazy Good 
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                BRH someone help me out with chapter 9
+            </p>
+            <button class="game-open">View </button>
+        </article>
+
+        <!-- CUPHEAD -->
+        <article class="game-card" data-status="playing" data-category="other" data-favourite="false">
+            <img src="images/cuphead.jpg" alt="Cuphead cover">
+            <h3>Cuphead</h3>
+            <span class="game-status playing">Currently Playing</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Good Good so far
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                only reason i started is due to its disney style characters.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- DEAD CELLS -->
+        <article class="game-card" data-status="playing" data-category="other" data-favourite="false">
+            <img src="images/deadcells.jpg" alt="Dead Cells cover">
+            <h3>Dead Cells</h3>
+            <span class="game-status playing">Currently playing</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                karta hu complete
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- DELTARUNE -->
+        <article class="game-card" data-status="completed" data-category="other" data-favourite="false">
+            <img src="images/deltarune.jpg" alt="Deltarune cover">
+            <h3>Deltarune</h3>
+            <span class="game-status completed">Completed</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Gets better with each chapter 
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                Its a very good game for casual gamers who want to have fun not playing competitive.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- HADES -->
+        <article class="game-card" data-status="wishlist" data-category="other" data-favourite="false">
+            <img src="images/hades.jpg" alt="Hades cover">
+            <h3>Hades</h3>
+            <span class="game-status wishlist">Wishlist</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Yet to play
+            </p>
+
+            <p>
+                <strong>Expectation:</strong>
+                Quite High
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- ORI AND THE BLIND FOREST -->
+        <article class="game-card" data-status="completed" data-category="other" data-favourite="false">
+            <img src="images/oriandtheblind.jpg" alt="Ori and the Blind Forest cover">
+            <h3>Ori and the Blind Forest</h3>
+            <span class="game-status completed">Completed</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Very positive
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                I am telling you Every panel can be your PC's wallpaper.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- ORI AND THE WILL OF THE WISPS -->
+        <article class="game-card" data-status="wishlist" data-category="other" data-favourite="false">
+            <img src="images/oriandwill.jpg" alt="Ori and the Will of the Wisps cover">
+            <h3>Ori and the Will of the Wisps</h3>
+            <span class="game-status wishlist">Wishlist</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Yet to play
+            </p>
+
+            <p>
+                <strong>Expectation:</strong>
+                OFC,after playing the first part HIGH EXPECTATION.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- OUTER WILDS -->
+        <article class="game-card" data-status="playing" data-category="other" data-favourite="false">
+            <img src="images/outerwilds.jpg" alt="Outer Wilds cover">
+            <h3>Outer Wilds</h3>
+            <span class="game-status playing">Currently Playing</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                so comfy
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                Khel leta hu jake pehle.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- SILKSONG -->
+        <article class="game-card" data-status="completed" data-category="other" data-favourite="false">
+            <img src="images/silksong.jpg" alt="Hollow Knight Silksong cover">
+            <h3>Hollow Knight: Silksong</h3>
+            <span class="game-status completed">Completed</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Overwhelmingly Positive
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                Crazy world and bigger characters.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- TO THE MOON -->
+        <article class="game-card" data-status="completed" data-category="other" data-favourite="false">
+            <img src="images/tothemoon.jpg" alt="To the Moon cover">
+            <h3>To the Moon</h3>
+            <span class="game-status completed">completed</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                Playthrough feels like living a Vivid storybook where the characters are beautifully written.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+
+        <!-- UNDERTALE -->
+        <article class="game-card" data-status="completed" data-category="other" data-favourite="false">
+            <img src="images/undertale.jpg" alt="Undertale cover">
+            <h3>Undertale</h3>
+            <span class="game-status completed">Completed</span>
+            <p>
+                <strong>Personal Rating:</strong>
+                Overwhelmingly Positive
+            </p>
+
+            <p>
+                <strong>Personal Review:</strong>
+                My ears are eager to hear MEGAloVANIA.
+            </p>
+            <button class="game-open">View</button>
+        </article>
+        
+        <!-- POKEMON FIRE RED -->
+        <article class="game-card"
+            data-status="completed"
+            data-category="pokemon"
+            data-favourite="false">
+
+            <img src="images/pokemonfirered.jpg" alt="Pokemon FireRed cover">
+            <h3>Pokémon FireRed</h3>
+            <span class="game-status completed">Completed</span>
+
+            <p><strong>Personal Rating:</strong><p>1000/10 (100% rated by my 12yr old self).</p>
+
+            <p><strong>Personal Review:</strong> Simple, classic..</p>
+
+            <button class="game-open">View</button>
+        </article>
+
+
+        <!-- POKEMON ADVENTURE RED CHAPTER -->
+        <article class="game-card"
+            data-status="completed"
+            data-category="pokemon"
+            data-favourite="false">
+
+            <img src="images/adventurered.jpg" alt="Pokemon Adventure Red Chapter cover">
+            <h3>Pokémon Adventure Red Chapter</h3>
+            <span class="game-status completed">Completed</span>
+
+            <p><strong>Personal Rating:</strong> Its a great game with an enormous map.</p>
+
+            <p><strong>Personal Review:</strong> Very strong review.</p>
+
+            <button class="game-open">View</button>
+        </article>
+
+
+        <!-- POKEMON BLACK -->
+        <article class="game-card"
+            data-status="completed"
+            data-category="pokemon"
+            data-favourite="false">
+
+            <img src="images/pokemonblack.jpg" alt="Pokemon Black cover">
+            <h3>Pokémon Black</h3>
+            <span class="game-status completed">Completed</span>
+
+            <p><strong>Personal Rating:</strong> will get 100 as it's my first nds game.</p>
+
+            <p><strong>Personal Review:</strong>ooh driftviel city aa gye ooye.</p>
+
+            <button class="game-open">View</button>
+        </article>
+
+
+        <!-- POKEMON BLACK 2 -->
+        <article class="game-card"
+            data-status="completed"
+            data-category="pokemon"
+            data-favourite="false">
+
+            <img src="images/pokemonblack2.jpg" alt="Pokemon Black 2 cover">
+            <h3>Pokémon Black 2</h3>
+            <span class="game-status completed">Completed</span>
+
+            <p><strong>Personal Rating:</strong> One of the game with various roosters.</p>
+
+            <p><strong>Personal Review:</strong> Don't tell N , I am here.</p>
+
+            <button class="game-open">View</button>
+        </article>
+
+
+        <!-- POKEMON ULTRA SUN -->
+        <article class="game-card"
+            data-status="completed"
+            data-category="pokemon"
+            data-favourite="false">
+
+            <img src="images/pokemonultrasun.jpg" alt="Pokemon Ultra Sun cover">
+            <h3>Pokémon Ultra Sun</h3>
+            <span class="game-status completed">Completed</span>
+
+            <p><strong>Personal Rating:</strong> Too much wildlife and everyone is ready to fight.</p>
+
+            <p><strong>Personal Review:</strong>Love the tapu's.</p>
+
+            <button class="game-open">View</button>
+        </article>
+        <!--Pokemon Platinium-->
+        <article class="game-card"
+            data-status="completed"
+            data-category="pokemon"
+            data-favourite="false">
+
+            <img src="images/pokemonpt.jpg" alt="Pokemon Platinium cover">
+            <h3>Pokémon Platinium</h3>
+            <span class="game-status completed">Completed</span>
+
+            <p><strong>Personal Review:</strong>Can it be more slow</p>
+
+            <p><strong>Personal Review:</strong>Cynthia you are such a sadist.</p>
+
+            <button class="game-open">View</button>
+        </article>
+
+
+        </div>
+
+        <p id="no-games" hidden>
+            No adventures found in this archive.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- GAME INFORMATION POPUP -->
+<dialog id="game-dialog">
+
+    <button id="close-dialog" aria-label="Close">
+        ✕
+    </button>
+
+    <img id="dialog-image" src="" alt="">
+
+    <h2 id="dialog-title"></h2>
+
+    <p id="dialog-status"></p>
+
+    <p id="dialog-details"></p>
+
+</dialog>
+
+
+<!-- JAVASCRIPT FILE -->
+<script src="games.js"></script>

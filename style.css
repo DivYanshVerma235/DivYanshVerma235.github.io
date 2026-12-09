@@ -1,0 +1,1018 @@
+:root 
+{
+    --navy: #315C78;
+    --terracotta: #CB795A;
+    --sky: #8ED6EA;
+    --butter: #F5CF65;
+    --cream: #FFF8E9;
+}
+
+body 
+{
+    background-color: #FFF8E9;
+    background-image: url("images/PallletTown.jpg");
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-attachment: fixed;      /* NEW: town stays put while you scroll */
+    image-rendering: pixelated;        /* NEW: crisp pixels instead of blur */
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.about-page
+{
+    background-image: url("images/about-bg.jpg");
+    image-rendering: auto;
+    background-position: center top;
+}
+
+.about-page nav
+{
+   background-color: rgba(184, 184, 230,0.50);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    box-shadow: 0 4px 12px rgba(45, 32, 22, 0.12);
+}
+
+.container 
+{
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 24px;
+}
+
+.welcome 
+{
+    min-height: 250px;
+    background-color: rgba(255, 248, 233, 0.92);
+    border: 4px solid var(--navy);
+    box-shadow:
+        inset 0 0 0 4px var(--cream),
+        inset 0 0 0 7px var(--sky),
+        -4px 4px 0 var(--butter);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.welcome h1 {
+    animation: float 3s ease-in-out infinite;
+}
+.welcome p 
+{
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1.2rem;
+}
+
+@keyframes float 
+{
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-6px); }
+}
+
+.card 
+{
+    background-color: white;
+    border: 2px solid #F4A6C1;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: -4px 4px 0px #F5CF65;
+    transition: 0.3s;
+}
+
+h1 
+{
+    font-family: "Press Start 2P", monospace;
+    font-size: 1.8rem;
+    line-height: 1.4;
+    letter-spacing: 2px;
+    color: var(--navy);
+    text-shadow: 3px 3px 0 var(--butter);
+}
+
+h2 
+{
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1.6rem;
+    color: var(--terracotta);
+    text-shadow: 2px 2px 0 #FFF3C4;
+}
+
+h1:hover 
+{
+    color: var(--terracotta);
+}
+
+.card:hover 
+{
+    transform: translateY(-2px);
+}
+
+a:hover 
+{
+    color: #CB795A;
+}
+
+img 
+{
+    transition: 0.3s;                  /* NEW: smooth zoom on hover */
+}
+
+.navbar 
+{
+    background-color: rgba(142,214,234,0.85);
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    position: sticky;                  /* NEW: stays at top while scrolling */
+    top: 10px;                         /* NEW */
+    z-index: 10;                       /* NEW: stays above the cards */
+}
+
+.navbar a 
+{
+    text-decoration: none;
+    font-family: "Pixelify Sans",sans-serif;
+    font-size: 1.1rem;
+    color: #315C78;
+    margin: 0 15px;
+    font-weight: bold;
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.navbar a:hover 
+{
+    color: #315C78;
+    background-color: #FFF3C4;
+    transform: translateX(-2px);
+}
+
+.interests:hover 
+{
+    background-color: #F5CF65;
+}
+
+.places:hover 
+{
+    background-color: #B9E5F2;
+}
+
+.card_who
+{
+    background-color: white;
+    border: 2px solid #B9E5F2;
+    border-radius: 15px;
+    padding: 12px;
+    margin-bottom: 20px;
+    box-shadow: -4px 4px 0px #F5CF65;
+    transition: 0.3s;
+}
+
+.card_websitename
+{
+    background-color: white;
+    border: 2px solid #B9E5F2;
+    border-radius: 15px;
+    padding: 12px;
+    margin-bottom: 20px;
+    box-shadow: -4px 4px 0px #F5CF65;
+    transition: 0.3s;
+}
+
+.card_who:hover
+{
+    background-color: #e6f2b8;
+    transform: translateY(-2px) ;
+}
+
+.card_websitename:hover
+{
+    background-color: #FBD5E2;
+    transform: translateX(-2px);
+}
+
+.polaroid
+{
+    background-color: white;
+    padding: 20px 20px 30px 20px;
+    width:fit-content;
+    margin:0 auto 20px;
+    transform:rotate(-3deg);
+    transition: 0.3s;
+    box-shadow: -4px 4px 0px #e6f2b8;
+}
+
+.polaroid figcaption
+{
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+.polaroid:hover
+{
+    transform: rotate(0deg) scale(1.03);
+}
+
+.footer 
+{
+    text-align: center;
+    font-family: "Pixelify Sans", sans-serif;
+    color: var(--navy);
+    background-color: rgba(255, 248, 233, 0.85);
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 30px;
+}
+.poetry-page
+{
+    background-image: url("images/poetry.png");
+    background-position: center top;
+    image-rendering: auto;
+}
+
+.poetry-page nav 
+{
+
+    background: rgba(235, 222, 201, 0.50);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    border: 1px solid rgba(44, 41, 38, 0.35);
+    border-radius: 14px;
+
+    box-shadow: 0 4px 12px rgba(45, 32, 22, 0.12);
+}
+
+ 
+
+.poetry-page nav a  
+{
+    color: #49392D;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.poetry-page nav a:hover 
+{
+    color: #A45F42;
+}
+.poem-card
+{
+    background-color: #c9b9ad;
+    opacity: 0.92;
+    border: 2px solid #988d91;
+    backdrop-filter: blur(5px);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: -4px 4px 0px #a7a191;
+    transition: 0.3s;
+}
+
+.poem-card:hover
+{
+    translate:trasformY(-2px);
+    box-shadow: -6px 6px 0px #F5CF65;
+}
+
+.poem-card summary
+{
+    cursor: pointer;
+    font-size: 20px;
+    font-family: "Pixelify Sans",sans-serif;
+    color: var(--black);
+}
+
+.poem-card summary:hover
+{
+    color: navy;
+}
+
+.poem-card p
+{
+    font-family: "Lora", serif;
+    font-size: 17px;
+}
+
+.origin
+{
+    border-color: var(--sky);
+}
+
+.origin-meta
+{
+    font-style: bold;
+    margin-top: 0;
+}
+
+.duck-lane
+{
+    position: relative;
+    height: 40px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.duck
+{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    font-size: 28px;
+    animation: duck-walk 10s linear infinite;
+}
+
+@keyframes duck-walk
+{
+    0%   { left: 0;                  transform: scaleX(-1); }
+    49%  { left: calc(100% - 32px);  transform: scaleX(-1); }
+    50%  { left: calc(100% - 32px);  transform: scaleX(1);  }
+    99%  { left: 0;                  transform: scaleX(1);  }
+    100% { left: 0;                  transform: scaleX(-1); }
+}
+
+
+.poem-card h2
+{
+    color: black;
+}
+
+
+/* =================================
+   JUEGOS - MAIN PAGE
+================================= */
+
+.games-page {
+    background-image: none;
+    color: #382D27;
+    font-family: 'Pixelify Sans', sans-serif;
+}
+
+
+/* WELCOME AREA */
+
+
+.games-page .navbar
+{
+    width: fit-content;
+    margin: 10px auto 25px;
+    padding:8px 150px;
+    margin-bottom:15px;
+    margin-top: 50px;
+}
+
+.games-page .game-welcome {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.games-page .game-welcome h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: clamp(24px, 4vw, 42px);
+    color: #C17B45;
+    margin-bottom: 25px;
+}
+
+.games-page .game-welcome p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+/* MAIN ARCHIVE LAYOUT */
+
+.games-page .game-archive {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px;
+}
+
+
+/* SIDEBAR */
+
+.games-page .game-sidebar {
+    width: 210px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background: #382D27;
+    padding: 18px;
+    border: 4px solid #79533B;
+    border-radius: 8px;
+    box-shadow: 5px 5px 0 #241C18;
+}
+
+.games-page .game-sidebar h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #C39A65;
+    margin: 10px 0;
+}
+
+
+/* SIDEBAR BUTTONS */
+
+.games-page .filter-btn {
+    background: #E8D9B9;
+    color: #382D27;
+
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 18px;
+
+    padding: 10px;
+    border: 2px solid #C39A65;
+    border-radius: 4px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.games-page .filter-btn:hover {
+    background: #C39A65;
+    transform: translateX(4px);
+}
+
+.games-page .filter-btn.active {
+    background: #C39A65;
+    border-color: #F0D5A0;
+}
+
+
+/* MAIN CONTENT */
+
+.games-page .game-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.games-page .archive-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.games-page .archive-heading h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 16px;
+    color: #A45F42;
+    line-height: 1.8;
+}
+
+
+/* SEARCH BAR */
+
+.games-page #game-search {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 12px;
+    margin-bottom: 25px;
+
+    background: #FFF8E9;
+    border: 3px solid #79533B;
+    border-radius: 5px;
+
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 18px;
+}
+
+
+/* RANDOM GAME BUTTON */
+
+.games-page #random-game {
+    background: #79533B;
+    color: #FFF0D5;
+
+    border: 2px solid #C39A65;
+    border-radius: 5px;
+
+    padding: 10px 15px;
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+.games-page #random-game:hover {
+    background: #A45F42;
+}
+
+
+/* GAME GRID */
+
+.games-page .game-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(210px, 1fr)
+    );
+    gap: 25px;
+}
+
+
+/* GAME CARDS */
+
+.games-page .game-card {
+    background: #E8D9B9;
+    border: 4px solid #79533B;
+    border-radius: 8px;
+
+    padding: 12px;
+    text-align: center;
+
+    box-shadow: 5px 5px 0 #382D27;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.games-page .game-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 8px 12px 0 #382D27;
+}
+
+
+/* GAME POSTERS */
+
+.games-page .game-card img {
+    width: 100%;
+    height: 230px;
+
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+
+/* GAME TITLES */
+
+.games-page .game-card h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 11px;
+    line-height: 1.8;
+
+    color: #382D27;
+}
+
+
+/* GAME DESCRIPTION */
+
+.games-page .game-card p {
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: #49392D;
+}
+
+
+/* STATUS LABELS */
+
+.games-page .game-status {
+    display: inline-block;
+    padding: 5px 9px;
+    margin: 8px 0;
+
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.games-page .game-status.completed {
+    background: #78866A;
+    color: white;
+}
+
+.games-page .game-status.playing {
+    background: #567C91;
+    color: white;
+}
+
+.games-page .game-status.wishlist {
+    background: #B88743;
+    color: white;
+}
+
+
+/* VIEW DOSSIER BUTTON */
+
+.games-page .game-open {
+    background: #382D27;
+    color: #E8D9B9;
+
+    border: 2px solid #C39A65;
+    border-radius: 4px;
+
+    padding: 9px 14px;
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+.games-page .game-open:hover {
+    background: #A45F42;
+}
+
+
+/* EMPTY SEARCH RESULT */
+
+.games-page #no-games {
+    text-align: center;
+    font-size: 20px;
+    padding: 30px;
+}
+
+
+/* GAME INFORMATION DIALOG */
+
+.games-page #game-dialog {
+    width: min(450px, 85%);
+    max-height: 85vh;
+    overflow-y: auto;
+
+    background: #E8D9B9;
+    color: #382D27;
+
+    border: 5px solid #79533B;
+    border-radius: 8px;
+
+    padding: 25px;
+    text-align: center;
+}
+
+.games-page #game-dialog::backdrop {
+    background: rgba(20, 15, 12, 0.75);
+}
+
+.games-page #dialog-image {
+    max-width: 180px;
+    max-height: 240px;
+    object-fit: contain;
+}
+
+.games-page #game-dialog h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.games-page #game-dialog p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.games-page #close-dialog {
+    float: right;
+    background: #79533B;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    cursor: pointer;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .games-page .game-archive {
+        flex-direction: column;
+    }
+
+    .games-page .game-sidebar {
+        width: auto;
+        align-self: stretch;
+    }
+
+    .games-page .game-sidebar .filter-btn {
+        width: 100%;
+    }
+
+    .games-page .game-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .games-page .game-card img {
+        height: 170px;
+    }
+
+    .games-page .game-card h3 {
+        font-size: 9px;
+    }
+}
+
+.home-page
+{
+    background-color: #FFF8E9;
+    background-image: radial-gradient(#d7c9ad 0.7px, transparent 0.7px);
+    background-size: 18px 18px;
+    image-rendering: auto;
+    color: #344B42;
+}
+
+.home-page .container
+{
+    max-width: 1000px;
+    padding:24px;
+}
+
+.home-page .navbaar
+{
+    background: #DCE6E8;
+    border: 2px solid #315C78;
+    border-radius: 15px 10px 17px 9px;
+    box-shadow: 4px 4px 0 #315C78;
+}
+
+.home-page .navbar a
+{
+    font-family: 'Pixelify Sans',sans-serif;
+    color: #315C78;
+}
+
+.home-hero
+{
+    position : relative;
+    background: #F5CF65;
+    border: 3px solid #344B42;
+    border-radius: 18px 12px 20px 10px;
+    padding: 30px 35px 18px;
+    margin-bottom: 45px;
+    box-shadow: 7px 7px 0 #344b34;
+    overflow: hidden; 
+}
+
+.hero-note ,
+.section-number
+{
+   font-family: 'Pixelify Sans',sans-serif;
+   font-size: 14px;
+   letter-sapcing:2px;
+   color: #79533B;
+}
+
+.hero-content 
+{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    min-height: 290px;
+}
+
+.handwritten
+{
+    font-family: 'Caveat',cursive;
+    font-size: 27px;
+    font-weight: 600;
+    color: #A45F42;
+}
+
+.home-hero h1
+{
+   font-family: "press Start 2P",monospace;
+   font-size: clamp(30px,5vw,55px);
+   line-height:1.5;
+   color:#315C78;
+   text-shadow: 4px 4px 0 #FFF8E9;
+}
+
+.home-hero h1 span 
+{
+    color: #CB795A;
+    font-size: 25px;
+    vertical-align: top;
+}
+
+.hero-description {
+    max-width: 470px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #344B42;
+}
+
+.hero-doodle {
+    width: 190px;
+    min-width: 150px;
+    text-align: center;
+    transform: rotate(5deg);
+    font-family: "Caveat", cursive;
+    font-size: 24px;
+}
+
+.sun-doodle {
+    font-size: 95px;
+    color: #CB795A;
+    line-height: 1.2;
+}
+
+.hero-doodle span {
+    font-size: 35px;
+}
+
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px dashed #79533B;
+    padding-top: 12px;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 13px;
+    color: #79533B;
+}
+
+/* EXPLORE SECTION */
+
+.explore-section {
+    margin: 50px 0;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2,
+.notebook-title h2 {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: clamp(25px, 4vw, 34px);
+    color: #315C78;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.explore-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 210px;
+    padding: 22px;
+    text-decoration: none;
+    color: #344B42;
+    border: 2px solid #344B42;
+    border-radius: 13px 20px 12px 18px;
+    box-shadow: 5px 5px 0 #344B42;
+    transition: 0.25s ease;
+}
+
+.explore-card:hover {
+    transform: translateY(-7px) rotate(-1deg);
+    box-shadow: 8px 10px 0 #344B42;
+}
+
+.about-card {
+    background: #DCE6E8;
+}
+
+.poetry-card {
+    background: #E8D9B9;
+}
+
+.games-card {
+    background: #D9E0D3;
+}
+
+.card-sticker {
+    align-self: flex-end;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 12px;
+    background: #FFF8E9;
+    padding: 5px 8px;
+    border: 1px dashed #79533B;
+    transform: rotate(4deg);
+}
+
+.card-icon {
+    font-size: 35px;
+    color: #A45F42;
+}
+
+.explore-card h3 {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 22px;
+    margin: 10px 0 5px;
+}
+
+.explore-card p {
+    font-size: 15px;
+    margin-top: 0;
+}
+
+.card-arrow {
+    align-self: flex-end;
+    font-size: 25px;
+}
+
+/* NOTEBOOK */
+
+.notebook-section {
+    background: #FFFDF5;
+    border: 2px dashed #A45F42;
+    border-radius: 8px 18px 10px 15px;
+    padding: 28px;
+    margin: 45px 0;
+    transform: rotate(-0.4deg);
+    box-shadow: 5px 5px 0 #E8D9B9;
+}
+
+.notebook-title .handwritten {
+    margin-top: -5px;
+}
+
+.interest-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.interest-list span {
+    background: #DCE6E8;
+    color: #315C78;
+    border: 1px solid #315C78;
+    border-radius: 20px 12px 18px 10px;
+    padding: 9px 15px;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 17px;
+    transform: rotate(-2deg);
+}
+
+.interest-list span:nth-child(even) {
+    transform: rotate(2deg);
+    background: #F5CF65;
+    color: #79533B;
+    border-color: #79533B;
+}
+
+.notebook-footer {
+    font-family: "Caveat", cursive;
+    font-size: 22px;
+    color: #A45F42;
+}
+
+/* FOOTER */
+
+.home-page .footer {
+    background: #DCE6E8;
+    border: 2px solid #315C78;
+    box-shadow: 4px 4px 0 #315C78;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 0;
+    }
+
+    .hero-doodle {
+        align-self: center;
+    }
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-hero {
+        padding: 22px;
+    }
+
+    .home-hero h1 {
+        font-size: clamp(25px, 8vw, 40px);
+    }
+
+    .notebook-section {
+        padding: 20px;
+    }
+}
